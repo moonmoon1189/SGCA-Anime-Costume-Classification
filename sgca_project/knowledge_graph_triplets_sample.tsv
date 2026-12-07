@@ -1,0 +1,46 @@
+head_entity	relation	tail_entity	directionality	target_style_domain	source_ontology
+Qixiong Ruqun	belongs to	Tang Dynasty	Directional	Han & Tang	China National Silk Museum
+Qixiong Ruqun	features structure	High Waist	Directional	Han & Tang	Palace Museum Digital Cultural Relics Database
+Jiaoling Youren	features structure	Cross Collar Right Fastening	Directional	Han & Tang	Palace Museum Digital Cultural Relics Database
+Jiaoling Youren	prevalent in	Han Dynasty	Directional	Han & Tang	China National Silk Museum
+Pibo	co-occurs with	Qixiong Ruqun	Symmetric	Han & Tang	Palace Museum Digital Cultural Relics Database
+Tang Round Collar Robe	prevalent in	Tang Dynasty	Directional	Han & Tang	Palace Museum Digital Cultural Relics Database
+Ming Official Robe	inherited from	Tang Round Collar Robe	Directional	Han & Tang	Palace Museum Digital Cultural Relics Database
+Yunjian	features structure	Cloud Collar Frame	Directional	Han & Tang	China National Silk Museum
+Beizi Coat	prevalent in	Song Dynasty	Directional	Han & Tang	China National Silk Museum
+Daxiushan Robe	co-occurs with	High Waist	Symmetric	Han & Tang	Palace Museum Digital Cultural Relics Database
+Hakama	features structure	Pleated Skirt	Directional	Wafu Traditional	Google Arts & Culture Fashion Project
+Wafu Kimono	distinguished from	Han Dynasty Robe	Directional	Wafu Traditional	Google Arts & Culture Fashion Project
+Furisode	features structure	Long Swinging Sleeves	Directional	Wafu Traditional	Metropolitan Museum of Art
+Furisode	co-occurs with	Obi Sash	Symmetric	Wafu Traditional	Metropolitan Museum of Art
+Kosode	inherited from	Heian Court Underrobe	Directional	Wafu Traditional	Google Arts & Culture Fashion Project
+Haori	co-occurs with	Hakama	Symmetric	Wafu Traditional	Metropolitan Museum of Art
+Junihitoe	prevalent in	Heian Period	Directional	Wafu Traditional	Google Arts & Culture Fashion Project
+Uchikake	belongs to	Edo Period	Directional	Wafu Traditional	Metropolitan Museum of Art
+Obijime	restricts	Obi Sash	Directional	Wafu Traditional	Metropolitan Museum of Art
+Corset	restricts	Waist Structure	Directional	Victorian	Metropolitan Museum of Art
+Corset	co-occurs with	Pannier	Symmetric	Victorian	Europeana Fashion
+Corset	prevalent in	Victorian Era	Directional	Victorian	Metropolitan Museum of Art
+Crinoline	features structure	Cage Skirt Frame	Directional	Victorian	Europeana Fashion
+Lace Edge	co-occurs with	High Collar Bodice	Symmetric	Victorian	Europeana Fashion
+Bustle Skirt	prevalent in	Late Victorian Era	Directional	Victorian	Metropolitan Museum of Art
+Leg of Mutton Sleeves	belongs to	Victorian Era	Directional	Victorian	Europeana Fashion
+Polonaise Overskirt	inherited from	Rococo Gown	Directional	Victorian	Metropolitan Museum of Art
+Basque Bodice	features structure	Pointed Waistline	Directional	Victorian	Europeana Fashion
+Mongolian Deel	features structure	Asymmetric Wrap Closure	Directional	Nomadic	Google Arts & Culture Fashion Project
+Nomadic Fur Coat	features structure	Animal Fur Trim	Directional	Nomadic	Europeana Fashion
+Pastoral Tunic	features structure	Irregular Cut	Directional	Nomadic	Google Arts & Culture Fashion Project
+Woven Pattern Belt	co-occurs with	Mongolian Deel	Symmetric	Nomadic	Google Arts & Culture Fashion Project
+Sheepskin Cloak	distinguished from	Silk Court Robe	Directional	Nomadic	Europeana Fashion
+Chapan Robe	prevalent in	Central Asian Steppe	Directional	Nomadic	Google Arts & Culture Fashion Project
+Boqta Headdress	belongs to	Yuan Nomadic Court	Directional	Nomadic	Palace Museum Digital Cultural Relics Database
+Felt Caftan	co-occurs with	Leather Bracers	Symmetric	Nomadic	Europeana Fashion
+Techwear Jacket	features structure	Asymmetric Stitching	Directional	Cyber/Wasteland	Curated Domain Taxonomy
+Tactical Harness	co-occurs with	Modular Cargo Pockets	Symmetric	Cyber/Wasteland	Curated Domain Taxonomy
+Wasteland Cloak	features structure	Distressed Layered Hem	Directional	Cyber/Wasteland	Curated Domain Taxonomy
+Techwear Jacket	distinguished from	Victorian Tailcoat	Directional	Cyber/Wasteland	Curated Domain Taxonomy
+Polymer Exoskeleton Guard	co-occurs with	Techwear Jacket	Symmetric	Cyber/Wasteland	Curated Domain Taxonomy
+Hardshell Anorak	features structure	High Collar Storm Hood	Directional	Cyber/Wasteland	Curated Domain Taxonomy
+Drop Crotch Cargo Pants	co-occurs with	Fidlock Buckle Rig	Symmetric	Cyber/Wasteland	Curated Domain Taxonomy
+Cyber Ronin Outerwear	inherited from	Traditional Haori Silhouette	Directional	Cyber/Wasteland	Curated Domain Taxonomy
+Scavenger Duster Coat	prevalent in	Post-Apocalyptic Genre	Directional	Cyber/Wasteland	Curated Domain Taxonomy
